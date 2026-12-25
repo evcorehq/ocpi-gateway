@@ -17,7 +17,7 @@ What belongs here:
 
 What belongs to another piece. Do not add it here:
 
-- Store parties or tokens: [ocpi-core](https://github.com/evcorehq/ocpi-core).
+- Store parties or tokens: [ocpi](https://github.com/evcorehq/ocpi).
 - Read or change the body of a request: the modules.
 - Define the party headers:
   [ocpi-contract](https://github.com/evcorehq/ocpi-contract).

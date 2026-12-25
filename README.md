@@ -28,7 +28,7 @@ repository holds only its tooling.
 
 | It does | It never does, and where that lives |
 | --- | --- |
-| Terminate TLS and check the credentials token with the core | Store parties or tokens: [ocpi-core](https://github.com/evcorehq/ocpi-core) |
+| Terminate TLS and check the credentials token with the core | Store parties or tokens: [ocpi](https://github.com/evcorehq/ocpi) |
 | Route each path to the module of the configuration file | Read or change the body of a request: the modules |
 | Send the requests of modules to other parties, with the right token | Define the party headers: [ocpi-contract](https://github.com/evcorehq/ocpi-contract) |
 
