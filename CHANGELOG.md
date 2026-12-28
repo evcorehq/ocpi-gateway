@@ -20,4 +20,5 @@ with the section names of Conventional Changelog. The project follows
 
 ### Documentation
 
+- The package comment tells what the gateway does and what works today.
 - Follow the rename of `ocpi-core` to `ocpi` in the links.
