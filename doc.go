@@ -5,7 +5,7 @@
 //
 //   - For a request that comes in, it checks the credentials token with the
 //     core, finds the module by the path, and forwards the request with the
-//     party headers of [github.com/evcorehq/ocpi-contract].
+//     party headers of [github.com/evcorehq/ocpicontract].
 //   - For a request that goes out, it takes the request of a module, gets the
 //     token of the target party from the core, adds it and sends the request.
 //

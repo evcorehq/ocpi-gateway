@@ -1,4 +1,4 @@
-# ocpi-gateway documentation
+# ocpigateway documentation
 
 This folder holds the documents that do not fit in godoc.
 
