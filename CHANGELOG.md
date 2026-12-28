@@ -8,6 +8,11 @@ with the section names of Conventional Changelog. The project follows
 
 ## [Unreleased]
 
+### ⚠ BREAKING CHANGES
+
+- The repository `ocpi-gateway` is now `ocpigateway`. The module path is
+  `github.com/evcorehq/ocpigateway`. The package name does not change.
+
 ### Build System
 
 - Add the shared tooling of the EVCore Go repositories: CI, Makefile,

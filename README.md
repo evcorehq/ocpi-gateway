@@ -1,11 +1,11 @@
-# ocpi-gateway
+# ocpigateway
 
-[![CI](https://github.com/evcorehq/ocpi-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/evcorehq/ocpi-gateway/actions/workflows/ci.yml)
-[![Go Reference](https://pkg.go.dev/badge/github.com/evcorehq/ocpi-gateway.svg)](https://pkg.go.dev/github.com/evcorehq/ocpi-gateway)
-[![Go version](https://img.shields.io/github/go-mod/go-version/evcorehq/ocpi-gateway?logo=go)](#requirements)
+[![CI](https://github.com/evcorehq/ocpigateway/actions/workflows/ci.yml/badge.svg)](https://github.com/evcorehq/ocpigateway/actions/workflows/ci.yml)
+[![Go Reference](https://pkg.go.dev/badge/github.com/evcorehq/ocpigateway.svg)](https://pkg.go.dev/github.com/evcorehq/ocpigateway)
+[![Go version](https://img.shields.io/github/go-mod/go-version/evcorehq/ocpigateway?logo=go)](#requirements)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-`ocpi-gateway` carries every OCPI request between the EVCore OCPI engine and
+`ocpigateway` carries every OCPI request between the EVCore OCPI engine and
 other parties, in both directions.
 
 > **Status:** in development, before v1.0.0. The API can change in any
@@ -17,7 +17,7 @@ The gateway is the only part of the engine that talks to other parties.
 
 For an incoming request it checks the credentials token with the core, finds
 the module by its path and forwards the request with the party headers of the
-[contract](https://github.com/evcorehq/ocpi-contract).
+[contract](https://github.com/evcorehq/ocpicontract).
 
 For an outgoing request it takes the request of a module, gets the token of
 the target party from the core, adds it and sends the request. A module never
@@ -30,9 +30,9 @@ repository holds only its tooling.
 | --- | --- |
 | Terminate TLS and check the credentials token with the core | Store parties or tokens: [ocpi](https://github.com/evcorehq/ocpi) |
 | Route each path to the module of the configuration file | Read or change the body of a request: the modules |
-| Send the requests of modules to other parties, with the right token | Define the party headers: [ocpi-contract](https://github.com/evcorehq/ocpi-contract) |
+| Send the requests of modules to other parties, with the right token | Define the party headers: [ocpicontract](https://github.com/evcorehq/ocpicontract) |
 
-`ocpi-gateway` is one piece of the EVCore OCPI engine. Every piece can be
+`ocpigateway` is one piece of the EVCore OCPI engine. Every piece can be
 used alone, by any project.
 
 ## Requirements
@@ -47,7 +47,7 @@ modules:
 
 | Module | Why |
 | --- | --- |
-| None | `ocpi-gateway` uses the standard library only. |
+| None | `ocpigateway` uses the standard library only. |
 
 ## Documentation
 

@@ -1,12 +1,12 @@
 # AGENTS.md
 
-This file is for people and coding agents who change `ocpi-gateway`. It
+This file is for people and coding agents who change `ocpigateway`. It
 lists the tools you need, the commands to run and the rules of the project.
 [CONTRIBUTING.md](CONTRIBUTING.md) explains the pull request process.
 
 ## What this repository is
 
-`ocpi-gateway` carries every OCPI request between the EVCore OCPI engine and
+`ocpigateway` carries every OCPI request between the EVCore OCPI engine and
 other parties, in both directions.
 
 What belongs here:
@@ -20,7 +20,7 @@ What belongs to another piece. Do not add it here:
 - Store parties or tokens: [ocpi](https://github.com/evcorehq/ocpi).
 - Read or change the body of a request: the modules.
 - Define the party headers:
-  [ocpi-contract](https://github.com/evcorehq/ocpi-contract).
+  [ocpicontract](https://github.com/evcorehq/ocpicontract).
 
 ## Terminology
 
